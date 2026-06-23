@@ -1,4 +1,4 @@
-# ML TASK 1: SALES & DEMAND FORECASTING FOR BUSINESSES
+# SALES & DEMAND FORECASTING FOR BUSINESSES
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square&logo=python&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-1.7.0-orange?style=flat-square)
