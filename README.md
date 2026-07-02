@@ -13,7 +13,8 @@ This project implements an Machine Learning forecasting pipeline to predict futu
 ---
 
 ## What This Forecast Means
-Retail sales are naturally chaotic—driven by unpredictable human behavior and sudden corporate bulk orders. This forecasting model acts as a strategic radar for the business. 
+<img width="1589" height="590" alt="download" src="https://github.com/user-attachments/assets/cde3c115-42f4-4aa4-969b-16b461878f0f" />
+Retail sales are naturally chaotic, driven by unpredictable human behavior and sudden corporate bulk orders. This forecasting model acts as a strategic radar for the business. 
 
 Instead of just looking at raw, chaotic daily numbers, the model learns the underlying momentum of the business. It analyzes:
 * **Calendar Seasonality:** Which months, quarters, and days of the week consistently drive the most revenue.
@@ -30,7 +31,7 @@ A predictive model shifts a business from being *reactive* to being *proactive*.
 By anticipating upcoming surges in demand (such as seasonal rushes identified by the model), the business can proactively order high-turnover stock to prevent stockouts and lost revenue. Conversely, it can avoid over-purchasing during projected market lulls, freeing up valuable warehouse space and reducing holding costs.
 
 ### 2. Strategic Staffing & Resource Allocation
-The model recognizes day-of-week and seasonal volume fluctuations. Store managers can use this forecast to schedule extra personnel during expected peak periods—ensuring excellent customer service—while reducing labor costs on slower days.
+The model recognizes day-of-week and seasonal volume fluctuations. Store managers can use this forecast to schedule extra personnel during expected peak periods-ensuring excellent customer service-while reducing labor costs on slower days.
 
 ### 3. Cash Flow Stability
 Predicting future sales allows for highly accurate budget allocation. If the forecast shows an impending dip in revenue, the business can manage operational expenses, delay non-essential investments, and ensure stable cash flow before the dip occurs.
@@ -38,7 +39,7 @@ Predicting future sales allows for highly accurate budget allocation. If the for
 ---
 
 ## Model Reliability & Technical Details
-The current model successfully maps the baseline seasonal flow of the Superstore, predicting daily sales within an average margin of error of **~$1,659 (MAE)**. 
+The current model successfully maps the baseline seasonal flow of the Superstore, predicting daily sales within an average margin of error of **~$1,652 (MAE)**. 
 
 While random, massive corporate orders will always create unpredictable single-day anomalies that no calendar-based model can perfectly predict, this baseline provides a reliable, data-driven roadmap.
 
